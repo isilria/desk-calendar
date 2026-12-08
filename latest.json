@@ -1,8 +1,8 @@
 {
     "appId":  "calendar-widget",
-    "version":  "0.1.17.0",
-    "url":  "https://github.com/isilria/desk-calendar/releases/tag/v0.1.17",
-    "notes":  "Win + D  숨김 방지 개선\r\n태스크　목록　동기화　개선",
-    "downloadUrl":  "https://github.com/isilria/desk-calendar/releases/download/v0.1.17/CalendarWidget-0.1.17.exe",
-    "sha256":  "0e62aa2c670aa1491c844057d2c5590ccba31352b0eb3220e49162fdde5ea448"
+    "version":  "0.1.22.0",
+    "url":  "https://github.com/isilria/desk-calendar/releases/tag/v0.1.22",
+    "notes":  "사용성 개선",
+    "downloadUrl":  "https://github.com/isilria/desk-calendar/releases/download/v0.1.22/CalendarWidget-0.1.22.exe",
+    "sha256":  "4ef71e94b541dcb88ae388971e6c34f3c0117bcc044f5f3191995575c1437659"
 }
