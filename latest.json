@@ -1,8 +1,8 @@
 {
     "appId":  "calendar-widget",
-    "version":  "0.1.28.0",
-    "url":  "https://github.com/isilria/desk-calendar/releases/tag/v0.1.28",
+    "version":  "0.1.29.0",
+    "url":  "https://github.com/isilria/desk-calendar/releases/tag/v0.1.29",
     "notes":  "세부 내용 창 스크롤 오류 수정",
-    "downloadUrl":  "https://github.com/isilria/desk-calendar/releases/download/v0.1.28/CalendarWidget-0.1.28.exe",
-    "sha256":  "893a01f55f7808c53fe2f3c897ab20c50abce89a28520830440052468d7330b1"
+    "downloadUrl":  "https://github.com/isilria/desk-calendar/releases/download/v0.1.29/CalendarWidget-0.1.29.exe",
+    "sha256":  "7911fbd6c3da976f8d8a53723d30225d3f648f633ad59bb6ba8931c8678a85af"
 }
