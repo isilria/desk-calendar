@@ -1,8 +1,8 @@
 {
     "appId":  "calendar-widget",
-    "version":  "0.1.31.0",
-    "url":  "https://github.com/isilria/desk-calendar/releases/tag/v0.1.31",
-    "notes":  "○ 항목 복사 기능 추가(ctrl + 드래그)",
-    "downloadUrl":  "https://github.com/isilria/desk-calendar/releases/download/v0.1.31/CalendarWidget-0.1.31.exe",
-    "sha256":  "85637876f898ea6d65561586a01c3170fc85f8db46e149c3d2c4b599c2fba684"
+    "version":  "0.1.32.0",
+    "url":  "https://github.com/isilria/desk-calendar/releases/tag/v0.1.32",
+    "notes":  "○ 숨김 버튼 추가",
+    "downloadUrl":  "https://github.com/isilria/desk-calendar/releases/download/v0.1.32/CalendarWidget-0.1.32.exe",
+    "sha256":  "8ef7947c2edb87a09d1a10afd7fa049a8f6c92eb233a0392f0edd4b9581b4a09"
 }
