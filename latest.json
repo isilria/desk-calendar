@@ -1,8 +1,8 @@
 {
     "appId":  "calendar-widget",
-    "version":  "0.1.38.0",
-    "url":  "https://github.com/isilria/desk-calendar/releases/tag/v0.1.38",
+    "version":  "0.1.39.0",
+    "url":  "https://github.com/isilria/desk-calendar/releases/tag/v0.1.39",
     "notes":  "○ 바탕화면보기로　숨김　안되도록　조정（숨김　필요시　직접　숨김　버튼을　통하여　숨김　처리）",
-    "downloadUrl":  "https://github.com/isilria/desk-calendar/releases/download/v0.1.38/CalendarWidget-0.1.38.exe",
-    "sha256":  "aac5698b98fce57451ad1bf83d8274e857bc6085755548df459eb83ecdb83763"
+    "downloadUrl":  "https://github.com/isilria/desk-calendar/releases/download/v0.1.39/CalendarWidget-0.1.39.exe",
+    "sha256":  "d9dd89d624c64560e1d33f0c0ddabd4256e25e612623929c993f8214ae49391d"
 }
