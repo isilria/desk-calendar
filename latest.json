@@ -1,8 +1,8 @@
 {
     "appId":  "calendar-widget",
-    "version":  "0.1.42.0",
-    "url":  "https://github.com/isilria/desk-calendar/releases/tag/v0.1.42",
-    "notes":  "○ 할　일　종일일정　등록　기능　추가",
-    "downloadUrl":  "https://github.com/isilria/desk-calendar/releases/download/v0.1.42/CalendarWidget-0.1.42.exe",
-    "sha256":  "5522661324da0104b673d280b76f3ce57d6c64887eca2b901cadfc700dadaeda"
+    "version":  "0.1.47.0",
+    "url":  "https://github.com/isilria/desk-calendar/releases/tag/v0.1.47",
+    "notes":  "월간/주간/일간 달력 개편\r\n카카오맵 길찾기 기능 추가",
+    "downloadUrl":  "https://github.com/isilria/desk-calendar/releases/download/v0.1.47/CalendarWidget-0.1.47.exe",
+    "sha256":  "ef771d71a4b7fae3ba8e4a075f11814fc7802868777e1b4e3c6da61b9f6d9734"
 }
